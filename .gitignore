@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated content
+outputs/
+assets/
+
+# Ignore specific scripts / folders
+banquet_hall.py
+templates/
+
+# Secrets
+service-account.json
+*.json
+.env
+
+# OS
+.DS_Store
